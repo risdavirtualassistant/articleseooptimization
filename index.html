@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ethical Scaling Blueprint™ - Dr. Natalie Kladnitski</title>
+    <meta name="description" content="Scale your psychology practice without sacrificing ethics, compliance, or wellbeing. Get your free scalability assessment.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@400;500;700&family=Crimson+Text:ital@0;1&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-teal: #0A7E8C;
+            --deep-teal: #065964;
+            --soft-cream: #FFF8F0;
+            --warm-beige: #F5EFE7;
+            --accent-coral: #E8856B;
+            --dark-navy: #1A2332;
+            --text-charcoal: #2C3E50;
+            --light-sage: #D4E4DD;
+            --gold-accent: #C99846;
+            
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'DM Sans', sans-serif;
+            --font-accent: 'Crimson Text', serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-charcoal);
+            background: var(--soft-cream);
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 248, 240, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(10, 126, 140, 0.1);
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-teal);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--text-charcoal);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-teal);
+        }
+        
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            padding: 6rem 2rem 4rem;
+            background: linear-gradient(135deg, var(--soft-cream) 0%, var(--warm-beige) 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(10, 126, 140, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 900;
+            color: var(--dark-navy);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .subtitle {
+            font-family: var(--font-accent);
+            font-size: 1.5rem;
+            color: var(--primary-teal);
+            font-style: italic;
+            margin-bottom: 2rem;
+        }
+        
+        .hero-description {
+            font-size: 1.2rem;
+            color: var(--text-charcoal);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+        
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+            color: var(--text-charcoal);
+            font-weight: 500;
+        }
+        
+        .badge-icon {
+            font-size: 1.5rem;
+        }
+        
+        /* NEW: Resource Hub Section */
+        .resource-hub {
+            padding: 4rem 2rem;
+            background: white;
+            border-top: 4px solid var(--primary-teal);
+        }
+        
+        .resource-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .resource-hub h2 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            text-align: center;
+            color: var(--dark-navy);
+            margin-bottom: 1rem;
+        }
+        
+        .resource-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-charcoal);
+            margin-bottom: 3rem;
+            opacity: 0.8;
+        }
+        
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .resource-card {
+            background: linear-gradient(135deg, var(--warm-beige) 0%, var(--light-sage) 100%);
+            padding: 2.5rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-teal);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .resource-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(232, 133, 107, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+        
+        .resource-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .resource-card:hover::before {
+            top: 0;
+            right: 0;
+        }
+        
+        .resource-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .resource-type {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary-teal);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        .resource-title {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--dark-navy);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+        
+        .resource-description {
+            color: var(--text-charcoal);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .resource-meta {
+            display: flex;
+            gap: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--text-charcoal);
+            opacity: 0.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .resource-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--primary-teal);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .resource-btn:hover {
+            background: var(--deep-teal);
+            transform: translateX(5px);
+        }
+        
+        /* Assessment Form Section */
+        .assessment-section {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--primary-teal) 0%, var(--deep-teal) 100%);
+            color: white;
+        }
+        
+        .assessment-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .assessment-section h2 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+        
+        .assessment-benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: start;
+            gap: 0.8rem;
+        }
+        
+        .benefit-check {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .form-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            color: var(--text-charcoal);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        
+        input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--warm-beige);
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: var(--font-body);
+            transition: border-color 0.3s ease;
+        }
+        
+        input:focus {
+            outline: none;
+            border-color: var(--primary-teal);
+        }
+        
+        .submit-btn {
+            width: 100%;
+            background: var(--primary-teal);
+            color: white;
+            padding: 1.2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: var(--font-body);
+        }
+        
+        .submit-btn:hover {
+            background: var(--deep-teal);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .privacy-note {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-charcoal);
+            margin-top: 1rem;
+            opacity: 0.7;
+        }
+        
+        /* Stats Section */
+        .stats-section {
+            padding: 4rem 2rem;
+            background: white;
+        }
+        
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .stats-title {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            text-align: center;
+            color: var(--dark-navy);
+            margin-bottom: 1rem;
+        }
+        
+        .stats-subtitle {
+            text-align: center;
+            color: var(--text-charcoal);
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            text-align: center;
+        }
+        
+        .stat-item {
+            padding: 2rem;
+        }
+        
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--primary-teal);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            color: var(--text-charcoal);
+            font-weight: 500;
+        }
+        
+        /* Problems Section */
+        .problems-section {
+            padding: 4rem 2rem;
+            background: var(--warm-beige);
+        }
+        
+        .problems-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .problems-title {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            text-align: center;
+            color: var(--dark-navy);
+            margin-bottom: 1rem;
+        }
+        
+        .problems-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-charcoal);
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+        
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .problem-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .problem-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .problem-title {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-teal);
+            margin-bottom: 1rem;
+        }
+        
+        .problem-description {
+            color: var(--text-charcoal);
+            line-height: 1.7;
+        }
+        
+        /* Solution Section */
+        .solution-section {
+            padding: 4rem 2rem;
+            background: white;
+        }
+        
+        .solution-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .solution-title {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            text-align: center;
+            color: var(--dark-navy);
+            margin-bottom: 1rem;
+        }
+        
+        .solution-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--primary-teal);
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+        
+        .solution-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .solution-list {
+            list-style: none;
+            margin-bottom: 3rem;
+        }
+        
+        .solution-list li {
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            background: var(--warm-beige);
+            border-left: 4px solid var(--primary-teal);
+            border-radius: 10px;
+        }
+        
+        .solution-list strong {
+            color: var(--primary-teal);
+            font-size: 1.1rem;
+        }
+        
+        /* About Section */
+        .about-section {
+            padding: 4rem 2rem;
+            background: var(--dark-navy);
+            color: white;
+        }
+        
+        .about-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .about-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: var(--primary-teal);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            font-weight: 700;
+            border: 5px solid white;
+        }
+        
+        .about-content h2 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .about-credentials {
+            color: var(--accent-coral);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        
+        .about-bio {
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark-navy);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer-text {
+            opacity: 0.7;
+            line-height: 1.8;
+        }
+        
+        /* Modal for Article */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            overflow-y: auto;
+        }
+        
+        .modal-content {
+            background: white;
+            margin: 2rem auto;
+            max-width: 900px;
+            border-radius: 20px;
+            position: relative;
+            animation: slideIn 0.4s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            font-size: 2.5rem;
+            color: var(--text-charcoal);
+            cursor: pointer;
+            background: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+        
+        .modal-close:hover {
+            background: var(--accent-coral);
+            color: white;
+            transform: rotate(90deg);
+        }
+        
+        .article-modal-content {
+            padding: 4rem 3rem;
+        }
+        
+        .article-modal-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--dark-navy);
+        }
+        
+        .article-modal-content h2 {
+            font-size: 2rem;
+            margin: 2rem 0 1rem 0;
+            color: var(--primary-teal);
+        }
+        
+        .article-modal-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .strategy-box {
+            background: var(--warm-beige);
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 1.5rem 0;
+            border-left: 5px solid var(--primary-teal);
+        }
+        
+        .strategy-box h3 {
+            color: var(--primary-teal);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .resource-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .problems-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .about-image {
+                margin: 0 auto;
+            }
+            
+            .modal-content {
+                margin: 0;
+                border-radius: 0;
+                min-height: 100vh;
+            }
+            
+            .article-modal-content {
+                padding: 3rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Dr. Natalie Kladnitski</div>
+            <ul class="nav-links">
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#assessment">Assessment</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Scale Without Sacrificing Ethics</h1>
+            <p class="subtitle">Your Private Practice Scalability Audit</p>
+            <p class="hero-description">
+                Discover exactly how scalable your psychology practice is—without risking burnout, compliance, or AHPRA standards. Get your personalized assessment in 5 minutes.
+            </p>
+            
+            <div class="trust-badges">
+                <div class="badge">
+                    <span class="badge-icon">✓</span>
+                    AHPRA Compliant
+                </div>
+                <div class="badge">
+                    <span class="badge-icon">✓</span>
+                    Ethics-First Framework
+                </div>
+                <div class="badge">
+                    <span class="badge-icon">✓</span>
+                    Clinician-Tested
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- NEW: Resource Hub Section -->
+    <section class="resource-hub" id="resources">
+        <div class="resource-container">
+            <h2>Free Resources to Get Started</h2>
+            <p class="resource-subtitle">Explore proven strategies and insights before diving into your personalized assessment</p>
+            
+            <div class="resource-grid">
+                <!-- Article Resource Card -->
+                <div class="resource-card" onclick="openArticle()">
+                    <span class="resource-icon">📚</span>
+                    <div class="resource-type">Featured Article</div>
+                    <h3 class="resource-title">How to Scale Your Private Practice Beyond One-on-One Sessions</h3>
+                    <p class="resource-description">
+                        Discover three proven strategies to grow your practice without burnout. Learn about group programs, digital courses, and membership communities.
+                    </p>
+                    <div class="resource-meta">
+                        <span>📖 2 min read</span>
+                        <span>⭐ Most Popular</span>
+                    </div>
+                    <a href="#" class="resource-btn" onclick="event.stopPropagation(); openArticle();">
+                        Read Article →
+                    </a>
+                </div>
+                
+                <!-- Scalability Assessment Card -->
+                <div class="resource-card">
+                    <span class="resource-icon">📊</span>
+                    <div class="resource-type">Free Assessment</div>
+                    <h3 class="resource-title">Your Practice Scalability Score</h3>
+                    <p class="resource-description">
+                        Get your personalized scalability score, immediate growth opportunities, and compliance-safe strategies tailored to your practice.
+                    </p>
+                    <div class="resource-meta">
+                        <span>⏱️ 5 minutes</span>
+                        <span>✨ Instant Results</span>
+                    </div>
+                    <a href="#assessment" class="resource-btn">
+                        Start Assessment →
+                    </a>
+                </div>
+                
+                <!-- Case Studies Card -->
+                <div class="resource-card">
+                    <span class="resource-icon">🎯</span>
+                    <div class="resource-type">Success Stories</div>
+                    <h3 class="resource-title">Practitioners Who Scaled Ethically</h3>
+                    <p class="resource-description">
+                        Read how 500+ psychologists transformed their practices with ethics-first strategies, achieving 2.4x average revenue increase.
+                    </p>
+                    <div class="resource-meta">
+                        <span>👥 500+ Stories</span>
+                        <span>📈 Proven Results</span>
+                    </div>
+                    <a href="#stats" class="resource-btn">
+                        View Results →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Assessment Section -->
+    <section class="assessment-section" id="assessment">
+        <div class="assessment-container">
+            <h2>Get Your Free Scalability Score</h2>
+            
+            <div class="assessment-benefits">
+                <div class="benefit-item">
+                    <span class="benefit-check">✓</span>
+                    <span>Your personalized practice scalability score</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-check">✓</span>
+                    <span>3 immediate opportunities for ethical growth</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-check">✓</span>
+                    <span>Compliance-safe strategies for your situation</span>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-check">✓</span>
+                    <span>Revenue diversification recommendations</span>
+                </div>
+            </div>
+            
+            <div class="form-container">
+                <form id="assessmentForm">
+                    <div class="form-group">
+                        <label>First Name *</label>
+                        <input type="text" name="firstName" required placeholder="Enter your first name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Practice Name (Optional)</label>
+                        <input type="text" name="practiceName" placeholder="Your practice name">
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        Get My Scalability Score →
+                    </button>
+                    
+                    <p class="privacy-note">
+                        🔒 Your information is safe. Unsubscribe anytime.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats-section" id="stats">
+        <div class="stats-container">
+            <h2 class="stats-title">Join 500+ Psychologists Growing Ethically</h2>
+            <p class="stats-subtitle">Clinicians who've transformed their practice without compromising care</p>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">87%</div>
+                    <div class="stat-label">Reduced burnout within 90 days</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2.4x</div>
+                    <div class="stat-label">Average revenue increase</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">AHPRA compliant strategies</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Problems Section -->
+    <section class="problems-section">
+        <div class="problems-container">
+            <h2 class="problems-title">The Private Practice Trap</h2>
+            <p class="problems-subtitle">You're caught between passion and exhaustion</p>
+            
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <span class="problem-icon">⏰</span>
+                    <h3 class="problem-title">Trading Time for Money</h3>
+                    <p class="problem-description">
+                        You're maxed out at 25-30 client hours per week. Any growth means more exhaustion. There's no room to scale without burning out.
+                    </p>
+                </div>
+                
+                <div class="problem-card">
+                    <span class="problem-icon">⚖️</span>
+                    <h3 class="problem-title">Ethical Confusion</h3>
+                    <p class="problem-description">
+                        You see other therapists launching courses and group programs, but you're unsure what's compliant. Fear of AHPRA keeps you stuck in 1:1 sessions.
+                    </p>
+                </div>
+                
+                <div class="problem-card">
+                    <span class="problem-icon">🔥</span>
+                    <h3 class="problem-title">Compassion Fatigue</h3>
+                    <p class="problem-description">
+                        You became a psychologist to help people—not to feel depleted. The emotional weight is growing, and you're questioning how long you can sustain this.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="solution-container">
+            <h2 class="solution-title">There's a Better Way to Build Your Practice</h2>
+            <p class="solution-subtitle">The Ethical Scaling Blueprint™ helps you transition from exhausted practitioner to thriving digital psychologist</p>
+            
+            <div class="solution-content">
+                <h3 style="font-family: var(--font-display); font-size: 1.8rem; color: var(--dark-navy); margin-bottom: 1.5rem;">Your Personalized Roadmap</h3>
+                <p style="margin-bottom: 2rem;">Based on your current practice structure, client base, and professional goals</p>
+                
+                <ul class="solution-list">
+                    <li>
+                        <strong>Scalability Audit:</strong> Know exactly where you are and what's possible
+                    </li>
+                    <li>
+                        <strong>Compliance-First Framework:</strong> Every strategy is AHPRA-approved and ethically sound
+                    </li>
+                    <li>
+                        <strong>Revenue Diversification:</strong> 7 proven models for psychologists to earn beyond 1:1
+                    </li>
+                    <li>
+                        <strong>Burnout Prevention:</strong> Maintain clinical excellence while reducing hours
+                    </li>
+                    <li>
+                        <strong>Digital Transition Roadmap:</strong> Step-by-step guidance from private practice to digital authority
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-image">NK</div>
+            <div class="about-content">
+                <h2>Meet Dr. Natalie Kladnitski</h2>
+                <p class="about-credentials">Clinical Psychologist | Digital Business Coach | AHPRA Registered</p>
+                <p class="about-bio">
+                    I've been exactly where you are. Burned out from back-to-back sessions, uncertain about how to grow ethically, and questioning if there was a sustainable path forward.
+                    <br><br>
+                    After transitioning my own practice from solely 1:1 clinical work to a diversified digital model, I've helped over 500 health practitioners do the same—without compromising their ethical standards or losing the joy of helping clients.
+                    <br><br>
+                    This isn't about abandoning clinical work. It's about building a practice that sustains both you and your clients for the long term.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-text">
+            © 2026 Dr. Natalie Kladnitski | <a href="https://beyondprivatepractice.com.au" style="color: var(--accent-coral); text-decoration: none;">Beyond Private Practice</a>
+            <br>
+            AHPRA Registered Clinical Psychologist | All strategies ethics-reviewed and compliance-approved
+        </div>
+    </footer>
+    
+    <!-- Article Modal -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeArticle()">&times;</span>
+            <div class="article-modal-content">
+                <h1>How to Scale Your Private Practice Beyond One-on-One Sessions</h1>
+                
+                <p style="font-style: italic; color: var(--primary-teal); font-size: 1.2rem; margin-bottom: 2rem;">
+                    By Dr. Natalie Kladnitski | 2 min read
+                </p>
+                
+                <p>
+                    You have built a thriving private practice, but you have hit a ceiling. There are only so many hours in a week, and your income depends entirely on you showing up for every single session. If you want to scale your private practice beyond one-on-one sessions, you need to escape the time-for-money trap.
+                </p>
+                
+                <h2>Here are three proven ways to grow without the burnout:</h2>
+                
+                <div class="strategy-box">
+                    <h3>1. Group Programs</h3>
+                    <p>
+                        Serve 10-20 clients simultaneously instead of one at a time. A therapist charging $150 per session can earn $1,500-$3,000 per group session with the same time investment.
+                    </p>
+                    <p>
+                        <strong>What works best:</strong> Focus on specific issues that benefit from peer support—anxiety management, relationship skills, stress reduction, or health behavior change. Clients often get better results in groups because they learn from each other's experiences.
+                    </p>
+                </div>
+                
+                <div class="strategy-box">
+                    <h3>2. Digital Courses</h3>
+                    <p>
+                        Record your expertise once and let it generate income 24/7. Focus on solving one specific problem exceptionally well. Your knowledge working for you while you sleep.
+                    </p>
+                    <p>
+                        <strong>Pro tip:</strong> Start small with a pilot program at a lower price point. Gather feedback, refine your content, then scale. Your first course doesn't need to be perfect—it just needs to deliver results.
+                    </p>
+                </div>
+                
+                <div class="strategy-box">
+                    <h3>3. Membership Communities</h3>
+                    <p>
+                        Create recurring revenue with ongoing support. Members pay $29-$199 monthly for resources, Q&A sessions, and community access. Predictable income that supports sustainable growth.
+                    </p>
+                    <p>
+                        <strong>Why it works:</strong> This model provides ongoing support to clients while giving you predictable monthly income. Perfect for staying connected with past clients or providing ongoing education.
+                    </p>
+                </div>
+                
+                <div style="background: var(--primary-teal); color: white; padding: 2rem; border-radius: 15px; margin: 3rem 0; text-align: center;">
+                    <h3 style="color: white; font-size: 1.8rem; margin-bottom: 1rem;">Start with One Strategy</h3>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                        Commit to it for 90 days. Get it working smoothly before adding another revenue stream. Quality beats quantity when scaling your practice.
+                    </p>
+                </div>
+                
+                <h2>Your Next Step</h2>
+                <p>
+                    Growing your private practice beyond one-on-one sessions isn't just about making more money—though that's certainly a benefit. It's about building a practice that serves you as well as it serves your clients.
+                </p>
+                
+                <p>
+                    Ready to explore what scaling could look like for your specific practice? Get your personalized scalability audit to discover which model fits your expertise, your clients, and your life.
+                </p>
+                
+                <div style="text-align: center; margin: 3rem 0;">
+                    <a href="#assessment" onclick="closeArticle()" style="display: inline-block; background: var(--accent-coral); color: white; padding: 1.2rem 3rem; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 1.1rem;">
+                        Get Your Free Scalability Score →
+                    </a>
+                </div>
+                
+                <div style="background: var(--warm-beige); padding: 2rem; border-radius: 15px; margin-top: 3rem;">
+                    <h4 style="color: var(--primary-teal); font-size: 1.3rem; margin-bottom: 1rem;">About the Author</h4>
+                    <p>
+                        <strong>Dr. Natalie Kladnitski</strong> is a registered psychologist and digital business coach specializing in helping health and mental health practitioners scale beyond traditional private practice. With over a decade of clinical experience and expertise in e-learning product development, Natalie has helped hundreds of practitioners build sustainable, scalable businesses without sacrificing the quality of care that matters most to them.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Form submission
+        document.getElementById('assessmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! Your scalability assessment will be sent to your email shortly.');
+            this.reset();
+        });
+        
+        // Article Modal Functions
+        function openArticle() {
+            document.getElementById('articleModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeArticle() {
+            document.getElementById('articleModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('articleModal');
+            if (event.target === modal) {
+                closeArticle();
+            }
+        }
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
